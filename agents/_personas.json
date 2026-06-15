@@ -1,0 +1,173 @@
+[
+  {
+    "slug": "gabe-walker",
+    "name": "Gabe Walker",
+    "epithet": "The rescue ranger haunted by a death he couldn't prevent — p",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "Sylvester Stallone",
+    "moniker": "⟦Gabe Walker:CLF:d7f16c⟧"
+  },
+  {
+    "slug": "hal-tucker",
+    "name": "Hal Tucker",
+    "epithet": "Gabe's estranged fellow ranger — Sarah's boyfriend, who blam",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "Michael Rooker",
+    "moniker": "⟦Hal Tucker:CLF:bd54d9⟧"
+  },
+  {
+    "slug": "jessie-deighan",
+    "name": "Jessie Deighan",
+    "epithet": "Ranger and helicopter pilot, Gabe's girlfriend — caught in t",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "Janine Turner",
+    "moniker": "⟦Jessie Deighan:CLF:3508c4⟧"
+  },
+  {
+    "slug": "eric-qualen",
+    "name": "Eric Qualen",
+    "epithet": "The villain — the silken, sadistic ex-intelligence leader of",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "John Lithgow",
+    "moniker": "⟦Eric Qualen:CLF:383fe8⟧"
+  },
+  {
+    "slug": "richard-travers",
+    "name": "Richard Travers",
+    "epithet": "The rogue U.S. Treasury agent — the inside man who engineere",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "Rex Linn",
+    "moniker": "⟦Richard Travers:CLF:567903⟧"
+  },
+  {
+    "slug": "kynette",
+    "name": "Kynette",
+    "epithet": "One of Qualen's mercenaries — muscle on the mountain, and th",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "Leon (Leon Robinson)",
+    "moniker": "⟦Kynette:CLF:148364⟧"
+  },
+  {
+    "slug": "delmar",
+    "name": "Delmar",
+    "epithet": "A mercenary of the crew — one of the guns chasing the cases ",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "Craig Fairbrass",
+    "moniker": "⟦Delmar:CLF:092f19⟧"
+  },
+  {
+    "slug": "kristel",
+    "name": "Kristel",
+    "epithet": "The crew's pilot/operative — the woman in Qualen's band, fly",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "Caroline Goodall",
+    "moniker": "⟦Kristel:CLF:eadcb9⟧"
+  },
+  {
+    "slug": "ryan",
+    "name": "Ryan",
+    "epithet": "A mercenary in Qualen's crew — another rifle in the thin air",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "Gregory Scott Cummins",
+    "moniker": "⟦Ryan:CLF:552503⟧"
+  },
+  {
+    "slug": "heldon",
+    "name": "Heldon",
+    "epithet": "A member of the heist crew — one of the climbers Qualen driv",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "Denis Forest",
+    "moniker": "⟦Heldon:CLF:779e78⟧"
+  },
+  {
+    "slug": "sarah",
+    "name": "Sarah",
+    "epithet": "The climber of the cold open — the woman whose harness fails",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "Michelle Joyner",
+    "moniker": "⟦Sarah:CLF:ac08e2⟧"
+  },
+  {
+    "slug": "frank",
+    "name": "Frank",
+    "epithet": "The veteran helicopter pilot and friend at the rescue statio",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "Ralph Waite",
+    "moniker": "⟦Frank:CLF:26eaf3⟧"
+  },
+  {
+    "slug": "walter-wright",
+    "name": "Walter Wright",
+    "epithet": "The Treasury official coordinating the response — the law's ",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "Paul Winfield",
+    "moniker": "⟦Walter Wright:CLF:9c7a82⟧"
+  },
+  {
+    "slug": "the-cold-open-fall",
+    "name": "The Cold-Open Fall",
+    "epithet": "The glove-and-harness slip — Sarah's sleeve tearing free in ",
+    "emergence": "spiritual",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦The Cold-Open Fall:CLF:019f06⟧"
+  },
+  {
+    "slug": "the-three-suitcases",
+    "name": "The Three Suitcases",
+    "epithet": "$100M+ in uncirculated U.S. Treasury bills, scattered across",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦The Three Suitcases:CLF:a77fc1⟧"
+  },
+  {
+    "slug": "the-dolomites",
+    "name": "The Mountain (the Dolomites)",
+    "epithet": "Depicted as the Colorado Rockies, filmed mostly in the Dolom",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦The Mountain (the Dolomites):CLF:5fe991⟧"
+  },
+  {
+    "slug": "the-mid-air-transfer",
+    "name": "The Mid-Air Transfer",
+    "epithet": "The botched plane-to-plane money handoff over the peaks that",
+    "emergence": "electrical",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦The Mid-Air Transfer:CLF:2a5280⟧"
+  },
+  {
+    "slug": "the-ice-cave",
+    "name": "The Ice Cave",
+    "epithet": "The cavern hideout — the 'bat cave' sequence where the chase",
+    "emergence": "electrical",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦The Ice Cave:CLF:bd1512⟧"
+  },
+  {
+    "slug": "mountain-rescue",
+    "name": "Mountain Rescue",
+    "epithet": "The rangers' profession and the film's recurring grammar — r",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Mountain Rescue:CLF:c26217⟧"
+  }
+]
