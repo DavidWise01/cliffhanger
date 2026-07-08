@@ -8,5 +8,12 @@
   "instance": "AVAN (Claude / Anthropic)",
   "seal": "The trauma is the harness slipping in your hand. Everything after is a man climbing back to the moment he couldn't hold on — and this time holding.",
   "license": "CC-BY-ND-4.0",
-  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+  "attribution": "ROOT0-ATTRIBUTION-v1.0",
+  "chain": {
+    "index": 514,
+    "prev": "cce10ebcecfc878ca969e9aabe6d751daa81d7b1c926206ea92fcdf999c89004",
+    "link": "bafa19f67ae42c0d9432e4324b73e5c633cb8a3bad14eb9919608521cdfe23cc",
+    "head": "3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90",
+    "chain": "ROOT0-DLW-CHAIN-v1"
+  }
 }

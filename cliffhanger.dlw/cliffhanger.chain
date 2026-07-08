@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 514
+slug  : cliffhanger
+seal  : 7d8244bc8afbbe18d28bf58e39a32d462ddb1c469a7160ca2fca38a97d6abc33
+prev  : cce10ebcecfc878ca969e9aabe6d751daa81d7b1c926206ea92fcdf999c89004
+link  : bafa19f67ae42c0d9432e4324b73e5c633cb8a3bad14eb9919608521cdfe23cc
+head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
